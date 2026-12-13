@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/ActionPanel.tsx","./src/components/ExportModal.tsx","./src/components/QaQueuePanel.tsx","./src/components/TimelineBar.tsx","./src/components/VideoCanvas.tsx","./src/types/schema.ts"],"version":"5.9.3"}

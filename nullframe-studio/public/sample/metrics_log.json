@@ -1,0 +1,116 @@
+{
+  "input": "test_samples/india_dashcam_day_25s.mp4",
+  "output_video": "test_samples/redacted/india_dashcam_day_25s_redacted.mp4",
+  "qa_json": "test_samples/redacted/qa_review.json",
+  "resolution": "1440x1080",
+  "fps_video": 30.0,
+  "frames_total": 750,
+  "frames_processed": 750,
+  "elapsed_sec": 252.5,
+  "processing_fps": 2.97,
+  "peak_rss_mb": 298.3,
+  "summary": {
+    "frames_with_detections": 750,
+    "frames_needing_qa": 8,
+    "total_detections": 9347,
+    "auto_redacted": 9339,
+    "needs_qa": 8,
+    "by_class": {
+      "vehicle": 3992,
+      "license_plate": 5342,
+      "face": 13
+    }
+  },
+  "detections_by_class": {
+    "face": 13,
+    "license_plate": 5342,
+    "vehicle": 3992,
+    "screen": 0
+  },
+  "model_notes": {
+    "face_detector": "YuNet (face_detection_yunet_2023mar.onnx), conf_floor=0.65, NMS IoU 0.45",
+    "coco_detector": "yolov5n.onnx (COCO; screens+vehicles), conf>=0.30",
+    "license_plate_detector": "license_plate_yolo11n.onnx drop-in supported; this run used tightened vehicle-ROI heuristic fallback (conf 0.78, stricter geometry/density)"
+  },
+  "high_sharpness_zero_license_plate_frames_count": 13,
+  "high_sharpness_zero_license_plate_frames_first_50": [
+    {
+      "frame_idx": 417,
+      "sharpness": 1502.27,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 422,
+      "sharpness": 1458.59,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 436,
+      "sharpness": 1611.95,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 438,
+      "sharpness": 1488.94,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 443,
+      "sharpness": 1513.33,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 445,
+      "sharpness": 1791.3,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 449,
+      "sharpness": 1700.24,
+      "vehicle_dets": 2,
+      "total_dets": 2
+    },
+    {
+      "frame_idx": 451,
+      "sharpness": 1796.44,
+      "vehicle_dets": 2,
+      "total_dets": 2
+    },
+    {
+      "frame_idx": 455,
+      "sharpness": 1422.07,
+      "vehicle_dets": 2,
+      "total_dets": 2
+    },
+    {
+      "frame_idx": 473,
+      "sharpness": 1259.04,
+      "vehicle_dets": 2,
+      "total_dets": 2
+    },
+    {
+      "frame_idx": 715,
+      "sharpness": 940.78,
+      "vehicle_dets": 3,
+      "total_dets": 3
+    },
+    {
+      "frame_idx": 721,
+      "sharpness": 1370.51,
+      "vehicle_dets": 2,
+      "total_dets": 2
+    },
+    {
+      "frame_idx": 723,
+      "sharpness": 1247.09,
+      "vehicle_dets": 4,
+      "total_dets": 4
+    }
+  ]
+}

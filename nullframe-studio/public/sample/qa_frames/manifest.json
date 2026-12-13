@@ -1,0 +1,27 @@
+[
+  {
+    "frame": 0,
+    "src": "/sample/qa_frames/audit_01_f00000.png",
+    "label": "f0000 \u2014 13 plates, 7 vehicles"
+  },
+  {
+    "frame": 30,
+    "src": "/sample/qa_frames/audit_02_f00030.png",
+    "label": "f0030 \u2014 6 plates, 6 vehicles"
+  },
+  {
+    "frame": 60,
+    "src": "/sample/qa_frames/audit_03_f00060.png",
+    "label": "f0060 \u2014 10 plates, 6 vehicles"
+  },
+  {
+    "frame": 90,
+    "src": "/sample/qa_frames/audit_04_f00090.png",
+    "label": "f0090 \u2014 4 plates, 6 vehicles"
+  },
+  {
+    "frame": 649,
+    "src": "/sample/qa_frames/audit_05_f00649.png",
+    "label": "f0649 \u2014 12 plates, 1 face, 5 vehicles"
+  }
+]

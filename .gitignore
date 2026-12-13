@@ -1,0 +1,21 @@
+# Environments / builds
+.venv/
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# OS/editor
+.DS_Store
+*.swp
+
+# Large local downloads / generated intermediates
+test_samples/Egv4FMYSMd8_1080p.mp4
+test_samples/redacted_v2/
+nullframe-redactor/eval_data/out_*/
+nullframe-redactor/eval_data/benchmark.json
+
+# Logs
+*.log
